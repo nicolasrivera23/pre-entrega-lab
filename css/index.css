@@ -16,7 +16,7 @@
 }
 
 .logo-img {
-  width: 400px;
+  width: 320px;
   height: 200px;
 }
 
@@ -179,7 +179,7 @@ input[type=email] {
   background-color: #04164b;
 }
 
-
+/* Footer */
 .footer {
   background-color: #d1dbf8;
   color: #041550;
@@ -206,10 +206,37 @@ input[type=email] {
 width: 25%;
 }
 
-@media only screen and (max-width: 720px) {
+/* Medias Querys */
+
+@media only screen and (320px <= width <= 768px) {
   .footer {
     flex-direction: column;
     align-items: center;
+  }
+  .menu {
+    background-color: pink;
+  }
+
+}
+
+
+@media only screen and (768.1px <= width <= 1024px) {
+  .menu {
+    background-color: green;
+  }
+  .logo-img {
+    width: 600px;
+    height: 300px;
+  }
+}
+
+@media only screen and (1024.1px <= width <= 1800px) {
+  .menu {
+    background-color: red;
+  }
+  .logo-img {
+    width: 800px;
+    height: 400px;
   }
 }
 
