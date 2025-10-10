@@ -56,12 +56,15 @@
 
 .tit-prod {
   text-align: center;
+  margin: 16px 0;
 }
 
 .prod-container {
   display: flex;
   justify-content: space-around;
   flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
 }
 
 .prod-item {
@@ -127,11 +130,12 @@
   font-size: clamp(16px, 4vw, 24px);
   text-align: center;
   font-family: Roboto, Verdana, Tahoma, sans-serif;
+  margin: 16px;
 }
 
 .form-container {
   text-align: center;
-  margin: 32px;
+  padding-bottom: 16px;
 }
 
 .formulario {
@@ -146,7 +150,8 @@
 input[type=text],[type=email],textarea {
   color: blue;
   border: none;
-  font-size: 16px;
+  font-size: 20px;
+  font-weight: 400;
 }
 
 input[type=text] {
@@ -218,8 +223,6 @@ width: 25%;
   }
 
 }
-
-
 @media only screen and (768.1px <= width <= 1024px) {
   .menu {
     background-color: green;
@@ -230,7 +233,7 @@ width: 25%;
   }
 }
 
-@media only screen and (1024.1px <= width <= 1800px) {
+@media only screen and (1024.1px <= width <= 2048px) {
   .menu {
     background-color: red;
   }
