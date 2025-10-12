@@ -186,16 +186,20 @@ input[type=email] {
 
 /* Footer */
 .footer {
-  background-color: #d1dbf8;
-  color: #041550;
+  background-color: #056c92;
+  color: azure;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
+  align-items: center;
   text-align: center;
+  padding: 32px 0;
+  gap: 16px 0;
 }
 
 .footer-links {
-  width: 25%;
+  width: 30%;
+  font-size: clamp(16px, 8vw, 32px);
 }
 
 .footer-ul {
@@ -204,11 +208,24 @@ input[type=email] {
 }
 
 .footer-mapa {
- width: 50%;
+ width: 40%;
 }
 
 .footer-redes {
-width: 25%;
+  width: 30%;
+}
+
+.footer-redes svg {
+  width: 80px;
+  fill: azure;
+}
+
+.copyright {
+  font-family: Roboto, sans-serif;
+  font-size: clamp(8px, 4vw, 16px);
+  text-align: center;
+  background-color: #000;
+  color: azure;
 }
 
 /* Medias Querys */
